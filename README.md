@@ -1,2 +1,2 @@
-# TRUE-Towards-Robust-Unique-and-Efficient-Model-Fingerprint-Generation-and-Verification
+# TRUE-Fingerprint
 Code release for the paper "TRUE: Towards Robust, Unique, and Efficient Model Fingerprint Generation and Verification".
